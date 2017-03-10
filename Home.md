@@ -8,7 +8,7 @@ It is in the scope of the daemon to:
 
 The daemon was designed to support customization and possibility of being extended, adding new streaming protocols or custom video sources.
 
-* [Quickstart Guide] (Quickstart)
+* [Quickstart Guide] (Quickstart Guide)
     * [Install the Pre-Requisites] (Quickstart#install-pre-requisites)
     * [Get the Source] (Quickstart#get-the-source)
     * [Compiling] (Quickstart#compiling)
