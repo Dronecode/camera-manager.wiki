@@ -4,7 +4,7 @@
 
 ### Video Discovery
 Camera Streaming Daemon scans the system devices looking for V4l2 devices to be added to the internal stream list. V4l2 API is used to retrieve extra information about the videos, such as resolution and supported formats.
-The Daemon can be extended to support custom video streams that are not supported by V4l. Information about that is documented at [Extending Camera Streaming Daemon] (Extending). All custom videos are also added to the internal video stream list.
+The Daemon can be extended to support custom video streams that are not supported by V4l. Information about that is documented at [Extending Camera Streaming Daemon](Extending). All custom videos are also added to the internal video stream list.
 
 ### Video Advertisement
 Zeroconf (http://www.zeroconf.org/) is the protocol used to advertise the available video as long as information about them. Using the Avahi(https://avahi.org/) implementation of the Zeroconf protocol we publish all video streams as _rtsp services with path, ip and port necessary to access the resource. Extra information about video is published using txt-record field from the avahi resource.
