@@ -30,4 +30,4 @@ Install:
 
 Camera streaming daemon is composed of a single binary that can be run without any aditional parameter:
 
-$ camera-streaming-daemon
+    $ camera-streaming-daemon
