@@ -10,4 +10,4 @@ The daemon was designed to support customization and possibility of being extend
 
 * [Quickstart Guide](Quickstart-Guide)
 * [Camera Streaming Daemon Flow](Camera-Streaming-Daemon-Flow)
-* [Extending Camera Streaming Daemon](Extending)
+* [Extending Camera Streaming Daemon](Extending-Camera-Streaming-Daemon)
