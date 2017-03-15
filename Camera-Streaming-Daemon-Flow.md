@@ -32,4 +32,4 @@ For example all following requests are supported for the videos published in the
  - rtsp://192.168.1.1:8554/video1?format=YUYV&width=640&height=480
    - Play video1 stream using YUYV format and resolution 640x480
  - rtsp://192.168.1.1:8554/video1?format=YUYV&width=800&height=600
-   - Play video1 stream using default configuration because 800x600 resoltution is not available for format YUYV.
+   - Play video1 stream using default configuration because 800x600 resolution is not available for format YUYV.
