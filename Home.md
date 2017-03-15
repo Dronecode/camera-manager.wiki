@@ -9,5 +9,5 @@ It is in the scope of the daemon to:
 The daemon was designed to support customization and possibility of being extended, adding new streaming protocols or custom video sources.
 
 * [Quickstart Guide](Quickstart-Guide)
-* [Camera Streaming Daemon Flow](Camera-Streaming-Daemon-Flow)
+* [Camera Streaming Daemon Flow](Basic-Flow-Camera-Streaming-Daemon)
 * [Extending Camera Streaming Daemon](Extending-Camera-Streaming-Daemon)
