@@ -7,7 +7,7 @@ In order to compile you need the following packages:
  - Avahi 0.6 or newer (https://github.com/lathiat/avahi)
  - GStreamer 1.10 or newer (https://gstreamer.freedesktop.org/)
 
-## Build
+## Build and Install
 
 Build system follows the usual configure/build/install cycle. Configuration is needed to be done only once. A typical configuration is shown below:
 
