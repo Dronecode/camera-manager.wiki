@@ -1,5 +1,3 @@
-# Quickstart Guide
-
 ## Install Pre-Requisites
 In order to compile you need the following packages:
 
