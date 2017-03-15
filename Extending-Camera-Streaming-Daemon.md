@@ -1,4 +1,3 @@
-# Extending Camera Streaming Daemon
 ## Create a Custom Video Stream
 StreamManager class keeps a list of Stream elements, each one representing a single available video stream. These Stream objects are used by AvahiPublisher and RTSPServer classes to perform the advertisement and streaming. Camera Streaming Daemon only provides a single implementation for the Stream abstract class, using V4l, but it is not hard to create a custom implementation for a video stream not using V4l.
 
