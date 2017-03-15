@@ -1,4 +1,3 @@
-# Camera Streaming Daemon Flow
 ## Basic Camera Streaming Daemon Flow
 [[images/Camera Streaming Daemon - flow.png|alt=Basic Camera Streaming Daemon Flow]]
 
