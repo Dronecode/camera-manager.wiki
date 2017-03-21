@@ -44,7 +44,13 @@ In order to use it, close the repository located at https://github.com/otaviobp/
 
 And build it, following the instructions in QGroundControl website: http://qgroundcontrol.org/dev/build_qgc_new
 
-This modified version of QGroundControl adds an option called "Zeroconf Cameras" another option to "VideoSource" combobox in General Settings panel. As soon as this option is selected, information and options about the video is loaded in "Video Streaming Widget", accessible in the Widgets menu (Widgets->Video Streaming).
+This modified version of QGroundControl adds an option called "Zeroconf Cameras" another option to "VideoSource" combobox in General Settings panel.
+
+[[images/qgc1.png|alt=QGroundControl Video Settings]]
+
+As soon as this option is selected, information and options about the video is loaded in "Video Streaming Widget", accessible in the Widgets menu (Widgets->Video Streaming).
+
+[[images/qgc2.png|alt=QGroundControl Video Streaming Widget]]
 
 In Video Streaming widget, select the desired video stream and, optionally, format and resolution. The video will start playing in Video Area automatically.
 
