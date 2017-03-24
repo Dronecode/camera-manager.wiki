@@ -2,7 +2,15 @@ Last available image for Aero doesn't have all dependencies to run Camera-Stream
 
 ## Build an updated Aero image
 
-Follow instructions on https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#get-sources in order to build and flash an Intel Aero image with last updated changes. Boot Aero board and set up an ssh connection with your computer, following information on https://github.com/intel-aero/meta-intel-aero/wiki/Functionality#wi-fi
+Follow instructions on https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#get-sources in order to get Aero sources. After running `repo sync` command checkout the master branch in meta-intel-aero directory.
+
+    $ cd meta-intel-aero
+    $ git checkout intel-aero/master
+    $ cd ..
+
+After that, keep following the guide from: https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#set-environment to build and flash the image.
+
+Now it is necessary to boot Aero board and set up an ssh connection with your computer, following information on https://github.com/intel-aero/meta-intel-aero/wiki/Functionality#wi-fi
 
 ## Copy camera-streaming-daemon to Aero board
 
