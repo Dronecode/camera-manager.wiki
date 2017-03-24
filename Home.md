@@ -11,4 +11,5 @@ The daemon was designed to support customization and possibility of being extend
 * [Quickstart Guide](Quickstart-Guide)
 * [Camera Streaming Daemon Flow](Basic-Flow-of-Camera-Streaming-Daemon)
 * [Samples](Samples)
+* [Deploying on Aero](Deploying-on-Aero)
 * [Extending Camera Streaming Daemon](Extending-Camera-Streaming-Daemon)
