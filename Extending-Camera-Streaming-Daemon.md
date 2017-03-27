@@ -11,6 +11,10 @@ There are two samples in [samples directory](https://github.com/01org/camera-str
 Camera Sample Custom adds two new classes to the daemon in order to support custom classes: StreamCustom and StreamBuilderCustom. StreamCustom is a class that extends Stream in order to represent a custom Stream. StreamBuilderCustom extends StreamBuilder in order to build the custom streams. No changes in main file or any other classes are necessary.
 
 #### StreamCustom
+StreamCustom class is a class that extends Stream class
+```C++
+class StreamCustom : public Stream {
+```
 
 Stream class has some methods that needs to be implemented by children classes: get_path, get_name, get_gstreamer_pipeline and get_formats. Optionally finalize_gstreamer_pipeline can be overridden to clean any resource that was created by create_gstreamer_pipeline.
 
@@ -83,3 +87,43 @@ void StreamRealSense::finalize_gstreamer_pipeline(GstElement *pipeline)
     //Perform clean up
 }
 ```
+
+#### StreamBuilderCustom
+This is the class that will create the custom streams. It is essential that it extends StreamBuilder, because StreamBuilder constructor will register it as a StreamBuilder class.
+
+```C++
+class StreamBuilderCustom final : public StreamBuilder {
+```
+
+And it is necessary to create one instance of the StreamBuilderCustom object. We suggest doing it as a static variable in the cpp file
+```C++
+static StreamBuilderCustom stream_builder;
+```
+
+Method build_streams should be implemented to create the desired streams. This method is called by StreamManager and Streams created by it are kept during the execution of Camera-Streaming-Daemon to be used when publishing avahi services and when creating the gstreamer pipeline to stream the video.
+
+```C++
+std::vector<Stream *> StreamBuilderCustom::build_streams()       
+{                                                                
+    std::vector<Stream *> streams;                               
+                                                                 
+    streams.push_back(new StreamCustom());                       
+                                                                 
+    return streams;                                              
+}                                                                
+```
+
+### Adding StreamCustom and StreamBuilderCustom to the build system
+
+Now it is necessary to build and link StreamCustom and StreamBuildCustom classes to your final binary. We use [samples/Makefile.am](https://github.com/01org/camera-streaming-daemon/tree/master/samples/Makefile.am) file to add them
+```makefile
+camera_sample_custom_SOURCES = \  
+   ${base_files} \               
+   ../src/main.cpp \             
+   stream_builder_custom.h \     
+   stream_builder_custom.cpp \   
+   stream_custom.cpp \           
+   stream_custom.h               
+```
+
+Note that the main file used is the same main file from camera-streaming-daemon
