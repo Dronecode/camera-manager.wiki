@@ -23,7 +23,21 @@ It is possible to use the application avahi-browse to retrieve the information p
         txt = ["name=USB_Camera_1" "frame_size[0]=YUYV(640x480,160x120,320x180,320x240,424x240,640x360,640x480)"]
 
 ## Video Streaming
-Camera Streaming Daemon is using GStreamer RTSP servers to handle video streaming. Path from RTSP URI is used to select which video will be streamed and query parameters are used to select the video format and resolution.
+Camera Streaming Daemon is using GStreamer RTSP servers to handle video streaming and the resources are accessed using a rtsp URI created using the information from zeroconf output.
+
+The base URI to access video streams is:
+
+    rtps://ADDRESS:PORT/VIDEO_STREAM_ID[?option1=value1&option2=value2...]
+
+Where:
+ - ADDRESS is the hostname or IP of the remote server, informed in zeroconf IP field.
+ - PORT is the port of the RTPS server, informed in zeroconf port field
+ - VIDEO_STREAM_ID is the name of the video stream, informed in zeroconf name field 
+
+The supported optional parameters option1, option2,...,optionN, as long as its values are any from:
+ - height, The height of the video stream
+ - width, The width of the video stream
+
 For example all following requests are supported for the videos published in the previous section:
  - rtsp://192.168.1.1:8554/video0
    - Play video0 stream using default configuration.
