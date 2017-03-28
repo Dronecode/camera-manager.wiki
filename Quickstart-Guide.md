@@ -42,7 +42,7 @@ There is a QGroundControl branch, still under development, but functional on Lin
 
 In order to use it, close the repository located at https://github.com/otaviobp/qgroundcontrol/tree/camera-streaming-daemon-support:
 
-    $ git clone https://github.com/otaviobp/qgroundcontrol.git
+    $ git clone -b camera-streaming-daemon-support https://github.com/otaviobp/qgroundcontrol.git
 
 And build it, following the instructions in QGroundControl website: http://qgroundcontrol.org/dev/build_qgc_new
 
