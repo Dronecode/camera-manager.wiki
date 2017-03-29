@@ -1,12 +1,12 @@
 ## Install Pre-Requisites
 In order to compile you need the following packages:
 
- - GCC/G++ compiler 5 or newer
+ - GCC/G++ compiler 4.9 or newer
  - C and C++ standard libraries
- - GLib 2.44 or newer (https://wiki.gnome.org/Projects/GLib)
+ - GLib 2.42 or newer (https://wiki.gnome.org/Projects/GLib)
  - Avahi 0.6 or newer (https://github.com/lathiat/avahi)
- - GStreamer 1.8.3 or newer (https://gstreamer.freedesktop.org/)
- - GStreamer RTSP Server 1.8.3 or newer (https://gstreamer.freedesktop.org/modules/gst-rtsp-server.html)
+ - GStreamer 1.4 or newer (https://gstreamer.freedesktop.org/)
+ - GStreamer RTSP Server 1.4 or newer (https://gstreamer.freedesktop.org/modules/gst-rtsp-server.html)
 
 
 ## Build and Install
