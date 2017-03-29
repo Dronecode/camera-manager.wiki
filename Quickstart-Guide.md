@@ -1,3 +1,7 @@
+# Camera Streaming Daemon
+
+[![Build Status](https://travis-ci.org/01org/camera-streaming-daemon.svg?branch=master)](https://travis-ci.org/01org/camera-streaming-daemon)
+
 ## Pre-Requisites
 In order to compile you need the following packages:
 
@@ -38,7 +42,7 @@ Currently there are no Ground Control System with full support for Camera Stream
 
 ### QGroundControl
 
-There is a QGroundControl branch, still under development, but functional on Linux, to discovery Camera Streaming Daemon streams and play them. 
+There is a QGroundControl branch, still under development, but functional on Linux, to discovery Camera Streaming Daemon streams and play them.
 
 In order to use it, close the repository located at https://github.com/otaviobp/qgroundcontrol/tree/camera-streaming-daemon-support:
 
@@ -72,7 +76,7 @@ camera-sample-client will list all discovered streams in an output like:
 
     (main_sample_client.cpp:110) Camera Streaming Client
     (main_sample_client.cpp:48) Service resolved: '/video0' (rtsp://192.168.1.1:8554/video0)
-    (main_sample_client.cpp:51) TXT: ["name=Integrated_Webcam_HD" 
+    (main_sample_client.cpp:51) TXT: ["name=Integrated_Webcam_HD"
     "frame_size[0]=MJPG(848x480,960x540,1280x720)"]
 
 #### Play the video using VLC
