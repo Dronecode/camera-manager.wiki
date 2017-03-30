@@ -44,7 +44,7 @@ Currently there are no Ground Control System with full support for Camera Stream
 
 There is a QGroundControl branch, still under development, but functional on Linux, to discovery Camera Streaming Daemon streams and play them.
 
-In order to use it, close the repository located at https://github.com/otaviobp/qgroundcontrol/tree/camera-streaming-daemon-support:
+In order to use it, clone the repository located at https://github.com/otaviobp/qgroundcontrol/tree/camera-streaming-daemon-support:
 
     $ git clone -b camera-streaming-daemon-support https://github.com/otaviobp/qgroundcontrol.git
 
