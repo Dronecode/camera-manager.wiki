@@ -11,6 +11,7 @@ In order to compile you need the following packages:
  - Avahi 0.6 or newer (https://github.com/lathiat/avahi)
  - GStreamer 1.4 or newer (https://gstreamer.freedesktop.org/)
  - GStreamer RTSP Server 1.4 or newer (https://gstreamer.freedesktop.org/modules/gst-rtsp-server.html)
+ - Python2
 
 ## Fetch dependencies: ##
 
