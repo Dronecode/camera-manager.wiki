@@ -41,9 +41,47 @@ Install:
 
 Camera streaming daemon is composed of a single binary that can be run without any aditional parameter:
 
-    $ camera-streaming-daemon
+    $ csd
 
-## Testing
+## Testing MAVLink Advertisement
+
+Currently there are no Ground Control System with full support for Camera Streaming Daemon MAVLink advertisement, but there are 2 straightforward ways to test the daemon, using a WIP implementation in QGroundControl or camera-sample-mavlink-client sample.
+
+### QGroundControl
+
+There is a QGroundControl branch, still under development, but functional on Linux, to discovery Camera Streaming Daemon streams and play them.
+
+In order to use it, clone the repository located at https://github.com/otaviobp/qgroundcontrol/tree/csd_mavlink_support:
+
+    $ git clone -b csd_mavlink_support https://github.com/otaviobp/qgroundcontrol.git
+
+And build it, following the instructions in QGroundControl website: http://qgroundcontrol.org/dev/build_qgc_new
+
+This modified version of QGroundControl adds an option called "MAVLink Auto Discovery Streams" another option to "VideoSource" ComboBox in General Settings panel.
+
+[[images/qgc1.png|alt=QGroundControl Video Settings]]
+
+As soon as this option is selected, information and options about the video is loaded in "Video Streaming Widget", accessible in the Widgets menu (Widgets->Video Streaming).
+
+[[images/qgc2.png|alt=QGroundControl Video Streaming Widget]]
+
+In Video Streaming widget, select the desired video stream and, optionally the resolution. The video will start playing in Video Area automatically.
+
+### Sample
+
+#### Running the sample
+In camera-streaming-daemon samples repository there is one sample to list all drone's video stream found.
+The first step to build the samples:
+
+    $ make samples
+
+And then in a computer connected to the target drone using WiFi or any other Ethernet connection:
+
+    $ ./samples/camera-sample-mavlink-client
+
+More information about the camera-sample-mavlink-client is located in [[samples|Samples#camera-sample-mavlink-client]] wiki page.
+
+## Testing Avahi advertisement
 
 Currently there are no Ground Control System with full support for Camera Streaming Daemon, but there are 2 straightforward ways to test the daemon, using a WIP implementation in QGroundControl or camera-sample-client sample + vlc.
 
@@ -57,7 +95,7 @@ In order to use it, clone the repository located at https://github.com/otaviobp/
 
 And build it, following the instructions in QGroundControl website: http://qgroundcontrol.org/dev/build_qgc_new
 
-This modified version of QGroundControl adds an option called "Zeroconf Cameras" another option to "VideoSource" combobox in General Settings panel.
+This modified version of QGroundControl adds an option called "Zeroconf Cameras" another option to "VideoSource" ComboBox in General Settings panel.
 
 [[images/qgc1.png|alt=QGroundControl Video Settings]]
 
