@@ -132,6 +132,16 @@ In order to play the discovered stream, copy the video URI and open it using the
 
 VLC will start streaming your video.
 
+## Configuration files
+
+It's possible to use a .conf file to set custom options for Camera Streaming Daemon. By default, csd looks for  a file /etc/csd/main.conf. File location can be overriden via CSD_CONF_FILE  environment variable, or via -c switch when running csd. An example of conf file can be found on [samples/config.sample](https://github.com/01org/camera-streaming-daemon/blob/master/samples/config.sample)
+
+### Conf dirs
+
+Besides default conf file, it's also possible to use a directory in where to put some extra configuration files. Files on such directory will be read in alphabetical order, and can add or override configurations found on previous files.
+
+By default, /etc/csd/config.d is the directory, but it can be overriden via CSD_CONF_DIR environment variable, or via -d switch when running csd.
+
 ## Contributing
 
 Pull-requests are accepted on GitHub. Make sure to check coding style with the
@@ -141,4 +151,4 @@ test on real hardware.
 ### Valgrind
 
 In order to avoid seeing a lot of glib and gstreamer false positives memory leaks it is recommended to run valgrind using the followind command:
-    $ GDEBUG=gc-friendly G_SLICE=always-malloc valgrind --suppressions=valgrind.supp --leak-check=full --track-origins=yes --show-possibly-lost=no --num-callers=20 ./camera-streaming-daemon
+    $ GDEBUG=gc-friendly G_SLICE=always-malloc valgrind --suppressions=valgrind.supp --leak-check=full --track-origins=yes --show-possibly-lost=no --num-callers=20 ./csd
