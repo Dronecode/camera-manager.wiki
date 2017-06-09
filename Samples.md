@@ -32,18 +32,3 @@ And watch the video identified by /custom using vlc, for example:
     $ vlc rtsp://192.168.1.1:8554/custom
 
 More information on how to extend the daemon in [Extending Camera Streaming Daemon](Extending-Camera-Streaming-Daemon)
-
-## camera-sample-realsense
-
-This sample is also created to demonstrate how to extend the camera-streaming-daemon, but with a real use case. This sample uses Intel RealSense api to get objects depth to generate a representation video. This sample is only built if all RealSense libraries are installed and having a RealSense device connected to the board is necessary in order to run the sample.
-
-To test it run:
-
-    $ ./samples/camera-sample-custom
-
-
-And watch the video identified by /RealSense using vlc, for example:
-
-    $ vlc rtsp://192.168.1.1:8554/RealSense
-
-More information on how to extend the daemon in [Extending Camera Streaming Daemon](Extending-Camera-Streaming-Daemon)
