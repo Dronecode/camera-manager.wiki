@@ -27,7 +27,7 @@ Camera Streaming Daemon is using GStreamer RTSP servers to handle video streamin
 
 The base URI to access video streams is:
 
-    rtps://ADDRESS:PORT/VIDEO_STREAM_ID[?option1=value1&option2=value2...]
+    rtsp://ADDRESS:PORT/VIDEO_STREAM_ID[?option1=value1&option2=value2...]
 
 Where:
  - ADDRESS is the hostname or IP of the remote server, informed in zeroconf IP field.
