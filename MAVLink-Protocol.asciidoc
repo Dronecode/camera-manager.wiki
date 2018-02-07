@@ -1,0 +1,1 @@
+Camera-Streaming-Daemon supports MAVLink Protocol for communication between Camera and Ground Control Station(GCS)
